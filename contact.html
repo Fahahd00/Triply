@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Triply - تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html" aria-label="Triply Home">
+                <img src="png/logo.png" alt="Triply Logo">
+                <span class="logo-word">Triply</span>
+            </a>
+            <div class="nav-center">
+                <ul class="nav-links" role="list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html" class="active">تواصل معنا</a></li>
+                </ul>
+                <a class="cta-btn" href="index.html#offers">اكتشف العروض</a>
+            </div>
+            <div class="quick-actions">
+                <button class="theme-toggle" type="button" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false"><span class="theme-toggle__icon" aria-hidden="true"></span></button>
+                <div class="user-info" aria-label="معلومات المستخدم" data-email="aisha@triply.sa">
+                    <div class="avatar" aria-hidden="true">ع</div>
+                    <span class="username">عائشة</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="contact">
+            <div class="contact-header">
+                <h1>تواصل معنا</h1>
+                <p>فريق Triply جاهز لمساعدتك في تصميم رحلات متكاملة أو الإجابة عن أي استفسار تشغيلي. اختر القناة الأنسب وسيتم التواصل معك خلال ساعات العمل الرسمية.</p>
+            </div>
+
+            <div class="contact-shell">
+                <div class="contact-info">
+                    <article class="contact-card">
+                        <h2>مكتب الرياض</h2>
+                        <p>مركز عمليات Triply لإدارة الحجوزات وضمان جودة الرحلات للشركات والعائلات.</p>
+                        <ul class="contact-meta" role="list">
+                            <li role="listitem"><span class="meta-label">الهاتف:</span> <a href="tel:+966500000000">+966 50 000 0000</a></li>
+                            <li role="listitem"><span class="meta-label">البريد:</span> <a href="mailto:support@triply.sa">support@triply.sa</a></li>
+                            <li role="listitem"><span class="meta-label">الساعات:</span> الأحد - الخميس 9 ص إلى 8 م</li>
+                        </ul>
+                    </article>
+                    <article class="contact-card">
+                        <h2>تعاونات وشراكات</h2>
+                        <p>نستقبل عروض التعاون مع الفنادق، شركات الطيران، والمنصات التقنية الداعمة لتجربة السفر.</p>
+                        <ul class="contact-meta" role="list">
+                            <li role="listitem"><span class="meta-label">البريد:</span> <a href="mailto:partners@triply.sa">partners@triply.sa</a></li>
+                            <li role="listitem"><span class="meta-label">مواعيد الاجتماعات:</span> حجز مباشر خلال 48 ساعة</li>
+                            <li role="listitem"><span class="meta-label">منسق الشراكات:</span> سديم التركي</li>
+                        </ul>
+                    </article>
+                    <article class="contact-card">
+                        <h2>الدعم الفوري</h2>
+                        <p>للرحلات الجارية يمكنك التواصل مع فريق العمليات لتعديلات المسار أو الطوارئ.</p>
+                        <ul class="contact-meta" role="list">
+                            <li role="listitem"><span class="meta-label">رقم الطوارئ:</span> <a href="tel:+966511111111">+966 51 111 1111</a></li>
+                            <li role="listitem"><span class="meta-label">واتساب الأعمال:</span> <a href="https://wa.me/966511111111" target="_blank" rel="noopener">ابدأ محادثة</a></li>
+                            <li role="listitem"><span class="meta-label">التوفر:</span> 24/7 لعملائنا الحاليين</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="contact-form-panel">
+                    <h2>نموذج تنسيق رحلة</h2>
+                    <p>أخبرنا عن تفاصيل رحلتك القادمة وسيتواصل معك أحد مستشاري السفر خلال يوم عمل واحد.</p>
+                    <form id="contactForm" class="contact-form" autocomplete="off">
+                        <div class="form-grid">
+                            <div class="input-field">
+                                <label for="fullName">الاسم الكامل</label>
+                                <input type="text" id="fullName" name="name" placeholder="اكتب اسمك الثلاثي" required>
+                            </div>
+                            <div class="input-field">
+                                <label for="email">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                            <div class="input-field">
+                                <label for="phone">رقم الهاتف</label>
+                                <input type="tel" id="phone" name="phone" placeholder="مثال: +966500000000">
+                            </div>
+                            <div class="input-field">
+                                <label for="company">الجهة أو الشركة</label>
+                                <input type="text" id="company" name="company" placeholder="اختياري">
+                            </div>
+                            <div class="input-field full">
+                                <label for="serviceType">نوع الخدمة المطلوبة</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="" disabled selected>اختر الخدمة</option>
+                                    <option value="corporate">برامج سفر للشركات</option>
+                                    <option value="family">رحلات عائلية مخصصة</option>
+                                    <option value="events">تنسيق فعاليات ومؤتمرات</option>
+                                    <option value="other">خدمة أخرى</option>
+                                </select>
+                            </div>
+                            <div class="input-field full">
+                                <label for="message">التفاصيل</label>
+                                <textarea id="message" name="message" rows="5" placeholder="أخبرنا عن الوجهات المفضلة، عدد المسافرين، وتواريخ الرحلة" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit">إرسال الطلب</button>
+                            <span class="form-note">* بالضغط على إرسال، توافق على تواصل فريق Triply معك لمتابعة تفاصيل الرحلة.</span>
+                        </div>
+                        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="contact-cta">
+                <div class="cta-content">
+                    <h2>تحتاج لاجتماع سريع؟</h2>
+                    <p>احجز مكالمة استشارية مدتها 30 دقيقة مع مستشار السفر لدينا لاستعراض احتياجات فريقك وتقديم خطة مبدئية.</p>
+                    <a class="cta-link" href="mailto:consult@triply.sa">حجز جلسة استشارية</a>
+                </div>
+                <div class="cta-support">
+                    <span>متوسط تأكيد الموعد: أقل من 6 ساعات</span>
+                    <span>لغة الدعم: العربية والإنجليزية</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="profile-overlay" id="profileOverlay" hidden aria-hidden="true"></div>
+    <aside class="profile-panel" id="profilePanel" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="profile-panel__header">
+            <h3>الملف الشخصي</h3>
+            <button type="button" class="profile-panel__close" id="closeProfilePanel" aria-label="إغلاق اللوحة">×</button>
+        </div>
+        <div class="profile-panel__body">
+            <div class="profile-info-card">
+                <div class="profile-info-row">
+                    <span class="profile-info-label">الاسم</span>
+                    <span class="profile-info-value" id="profileNameDisplay">عائشة</span>
+                </div>
+                <div class="profile-info-row">
+                    <span class="profile-info-label">البريد الإلكتروني</span>
+                    <span class="profile-info-value" id="profileEmailDisplay">aisha@triply.sa</span>
+                </div>
+            </div>
+            <form id="profileEditForm" class="profile-edit" autocomplete="off" hidden>
+                <label for="profileEditName">تحديث الاسم</label>
+                <input id="profileEditName" name="profileEditName" type="text" value="عائشة" required>
+                <div class="profile-edit__actions">
+                    <button type="submit" class="profile-save">حفظ</button>
+                    <button type="button" class="profile-cancel" id="cancelProfileEdit">إلغاء</button>
+                </div>
+            </form>
+            <div class="profile-actions">
+                <button type="button" class="profile-logout" id="profileLogout">تسجيل الخروج</button>
+            </div>
+            <div class="profile-form__message" id="profileMessage" role="status" aria-live="polite"></div>
+        </div>
+    </aside>
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="footer-logo" href="index.html" aria-label="Triply Home">
+                        <img src="png/logo.png" alt="Triply Logo" loading="lazy">
+                        <span>Triply</span>
+                    </a>
+                    <p>Triply تبني تجارب سفر متكاملة للشركات والعائلات عبر فريق متخصص يتابع كل التفاصيل من الفكرة وحتى العودة.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-nav" role="list">
+                        <li><a href="index.html#services">خدمات Triply</a></li>
+                        <li><a href="index.html#offers">عروض الموسم</a></li>
+                        <li><a href="index.html#faq">الأسئلة الشائعة</a></li>
+                        <li><a href="services.html">جميع الخدمات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>الدعم والتواصل</h4>
+                    <div class="footer-meta">
+                        <a href="mailto:support@triply.sa">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5a1.5 1.5 0 0 1 1.5-1.5h15a1.5 1.5 0 0 1 1.5 1.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11zm1.8-.3a.3.3 0 0 0-.3.3v.4l7.5 4.9 7.5-4.9v-.4a.3.3 0 0 0-.3-.3H4.8zm14.4 3.2-6.9 4.5a.9.9 0 0 1-.96 0L4.4 9.4v8.1a.3.3 0 0 0 .3.3h15a.3.3 0 0 0 .3-.3V9.4z"></path></svg>
+                            support@triply.sa
+                        </a>
+                        <a href="tel:+966500000000">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 3.2c.4-.4.9-.5 1.4-.3l3.2 1.3c.6.2.9.9.7 1.5l-.9 2.5c-.2.6.1 1.3.6 1.6l2.1 1.4c.5.3 1.2.3 1.6-.2l1.6-1.6c.5-.5 1.2-.6 1.8-.3l2.9 1.3c.6.3.9 1 .7 1.6-.8 2.4-2.4 4.7-4.7 6.5-2.3 1.7-4.9 2.7-7.4 2.8-.6 0-1.2-.3-1.4-.8l-1.2-2.7c-.2-.5-.1-1.1.3-1.5l1.9-1.9c.4-.4.4-1 .1-1.5l-1.2-1.8c-.3-.4-.8-.6-1.3-.5l-2.8.6c-.6.1-1.2-.1-1.5-.6L3 8.2c-.3-.5-.2-1.1.2-1.5l3.7-3.5z"></path></svg>
+                            +966 50 000 0000
+                        </a>
+                        <span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5a6.5 6.5 0 0 1 6.5 6.5c0 4.5-4.9 9.9-5.9 10.9-.3.3-.8.3-1.1 0-.9-1-5.9-6.4-5.9-10.9A6.5 6.5 0 0 1 12 2.5zm0 3a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"></path></svg>
+                            الرياض، المملكة العربية السعودية
+                        </span>
+                        <span>خدمة عملاء على مدار الساعة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2024 Triply. جميع الحقوق محفوظة.</span>
+                <div class="footer-social" aria-label="روابط التواصل الاجتماعي">
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="X">X</a>
+                    <a href="#" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <button type="button" class="scroll-top" aria-label="العودة إلى الأعلى"><span aria-hidden="true">↑</span></button>
+    <script src="main.js"></script>
+</body>
+</html>

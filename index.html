@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Triply - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html" aria-label="Triply Home">
+                <img src="png/logo.png" alt="Triply Logo">
+                <span class="logo-word">Triply</span>
+            </a>
+            <div class="nav-center">
+                <ul class="nav-links" role="list">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+                <a class="cta-btn" href="index.html#offers">اكتشف العروض</a>
+            </div>
+            <div class="quick-actions">
+                <button class="theme-toggle" type="button" aria-label="التبديل إلى الوضع الداكن" aria-pressed="false"><span class="theme-toggle__icon" aria-hidden="true"></span></button>
+                <div class="user-info" aria-label="معلومات المستخدم" data-email="aisha@triply.sa">
+                    <div class="avatar" aria-hidden="true">ع</div>
+                    <span class="username">عائشة</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <h1>رحلات أحلامك تبدأ من هنا</h1>
+                <p>Triply تساعدك على الوصول إلى الوجهات التي تحبها عبر خطط سفر مختصرة وواضحة، من تذاكر الطيران إلى أدق تفاصيل التجربة</p>
+                <div class="hero-actions">
+                    <a class="hero-btn primary" href="#services">استكشف الخدمات</a>
+                    <a class="hero-btn secondary" href="about.html">تعرّف علينا</a>
+                </div>
+            </div>
+        </section>
+        <section class="offers" id="offers" aria-labelledby="offers-title">
+            <div class="section-header">
+                <h2 id="offers-title">عروض الموسم</h2>
+                <p>اختر إحدى باقاتنا المصممة بعناية لتحصل على تجربة سفر متكاملة بأسعار تنافسية</p>
+            </div>
+            <div class="offers-grid">
+                <article class="offer-card">
+                    <span class="offer-tag">رحلات جوية</span>
+                    <h3>تخفيضات جدة إلى مصر</h3>
+                    <p>يوجد تخفيضات على رحلات من جدة إلى مصر مع خيارات متعددة للقاهرة والإسكندرية</p>
+                    <div class="offer-meta">
+                        <span class="price">وفر حتى 35% على التذاكر</span>
+                    </div>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-tag">فنادق تركيا</span>
+                    <h3>خصم 20% على الإقامة</h3>
+                    <p>خصم 20% على فنادق تركيا في إسطنبول، طرابزون وبودروم مع مزايا إفطار مجانية</p>
+                    <div class="offer-meta">
+                        <span class="price">خصم 20% مستمر</span>
+                    </div>
+                </article>
+                <article class="offer-card">
+                    <span class="offer-tag">فنادق جورجيا</span>
+                    <h3>إقامة بأسعار ميسرة</h3>
+                    <p>ابتداءً من 230 ريال على فنادق جورجيا مع خيارات تبليسي وباتومي للعائلات</p>
+                    <div class="offer-meta">
+                        <span class="price">ابتداءً من 230 ر.س</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="services-highlight" id="services" aria-labelledby="services-title">
+            <div class="section-header">
+                <h2 id="services-title">خدمات Triply</h2>
+                <p>تجربة متكاملة تبدأ من الفكرة وتنتهي بذكريات لا تُنسى. اختر ما يناسبك ودع الباقي علينا</p>
+            </div>
+            <div class="services-grid">
+                <a class="service-card service-card--calculator" href="services.html">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                            <rect x="10" y="8" width="44" height="48" rx="8" ry="8" fill="none" stroke="currentColor" stroke-width="3"/>
+                            <rect x="16" y="16" width="32" height="12" rx="3" ry="3" fill="currentColor" opacity="0.16"/>
+                            <line x1="22" y1="34" x2="30" y2="34" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                            <line x1="34" y1="34" x2="42" y2="34" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                            <line x1="22" y1="44" x2="30" y2="44" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                            <line x1="34" y1="44" x2="42" y2="44" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="service-card__body">
+                        <h3>حاسبة رحلتك الذكية</h3>
+                        <p>استكشف الحاسبة التي تدير رحلتك بالكامل من اختيار الوجهة وحتى تفاصيل الإقامة والفعاليات.</p>
+                        <ul class="service-card__list" role="list">
+                            <li>تحليل فوري للميزانية ومسار الرحلة</li>
+                            <li>اقتراحات محدثة حسب الموسم والاهتمامات</li>
+                        </ul>
+                    </div>
+                    <span class="service-card__cta">ابدأ التخطيط الآن</span>
+                </a>
+                <a class="service-card service-card--concierge" href="contact.html">
+                    <div class="service-card__icon" aria-hidden="true">
+                        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                            <path d="M12 46c0-11 9-20 20-20s20 9 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M20 24c0-6.6 5.4-12 12-12s12 5.4 12 12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M10 50h44" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M26 34h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="service-card__body">
+                        <h3>تنسيق رحلات متكامل</h3>
+                        <p>اطلب من فريقنا تنسيق رحلتك بكل التفاصيل عبر صفحة التواصل لنجهز لك الخطة المثالية.</p>
+                        <ul class="service-card__list" role="list">
+                            <li>مستشار سفر شخصي يتابعك من التخطيط للتنفيذ</li>
+                            <li>حجوزات موثوقة ودعم فوري أثناء الرحلة</li>
+                        </ul>
+                    </div>
+                    <span class="service-card__cta">تواصل مع فريق Triply</span>
+                </a>
+            </div>
+            <div class="services-note">كل خدمة يمكن تخصيصها بالكامل بما يتوافق مع أسلوبك واحتياجاتك.</div>
+        </section>
+        <section class="testimonials" aria-labelledby="testimonials-title">
+            <div class="section-header">
+                <h2 id="testimonials-title">آراء عملائنا</h2>
+                <p>مجتمع Triply يكبر بفضل تجارب سفر حقيقية وذكريات تبقى طويلاً.</p>
+            </div>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <p>“كانت رحلة عائلية إلى مصر منظمة بشكل مثالي. لم نضيع دقيقة على التخطيط، واستمتعنا بكل لحظة.”</p>
+                    <div class="testimonial-meta">
+                        <span class="name">وفاء السليمان</span>
+                        <span class="trip">مصر - فبراير 2025</span>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <p>“من اختيار الفندق إلى حجوزات المطاعم، كل شيء كان جاهزاً عند وصولنا إلى دبي. تجربة سلسة بالكامل.”</p>
+                    <div class="testimonial-meta">
+                        <span class="name">تركي الحربي</span>
+                        <span class="trip">دبي - يوليو 2024</span>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <p>“Triply أضافت للرحلة طابعاً خاصاً بتنظيم فعاليات يومية ممتعة في تركيا. بالتأكيد سنكرر التجربة.”</p>
+                    <div class="testimonial-meta">
+                        <span class="name">نورة العبدالله</span>
+                        <span class="trip">تركيا - أكتوبر 2024</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+            <div class="section-header">
+                <h2 id="faq-title">الأسئلة الشائعة</h2>
+                <p>إجابات على أكثر الاستفسارات التي تصلنا لتجهز رحلتك بثقة.</p>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>كيف أبدأ بتخطيط رحلتي مع Triply؟</summary>
+                    <p>ابدأ بتعبئة نموذج التواصل أو التحدث مع مستشار السفر، وسنعود إليك بخطة مبدئية خلال 24 ساعة.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>هل يمكن تخصيص الباقات بحسب الميزانية؟</summary>
+                    <p>نعم، نعدّل خطتك بالكامل بحسب ميزانيتك وعدد المسافرين ونوعية التجربة التي تبحث عنها.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>هل تشمل الخدمة المساعدة أثناء الرحلة؟</summary>
+                    <p>يتوفر دعم على مدار الساعة عبر التطبيق أو الواتساب لتعديل الحجوزات أو اقتراح أنشطة فورية.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>ماذا عن استرجاع المبالغ في حال إلغاء الرحلة؟</summary>
+                    <p>نقدم خيارات تأمين سفر مرنة ونساعدك في فهم شروط الاسترجاع لكل حجز قبل تأكيده.</p>
+                </details>
+            </div>
+        </section>
+        <section class="trust-convert" aria-labelledby="trust-title">
+            <div class="section-header">
+                <h2 id="trust-title">ثقة تنمو كل يوم</h2>
+                <p>Triply تدعم شبكات من الفنادق وشركات الطيران المعتمدة، ونبقي مجتمعنا على اطلاع بكل جديد.</p>
+            </div>
+            <div class="trust-grid">
+                <article class="trust-card trust-card--timeline" aria-labelledby="trust-timeline-title">
+                    <h3 id="trust-timeline-title">أحدث الرحلات المنجزة</h3>
+                    <ul class="trust-timeline" role="list">
+                        <li>
+                            <time datetime="2025-10-28">28 أكتوبر 2025</time>
+                            <span>عائلة السليمان &mdash; باريس الشتوية</span>
+                        </li>
+                        <li>
+                            <time datetime="2025-10-19">19 أكتوبر 2025</time>
+                            <span>مجموعة الأعمال &mdash; مؤتمر سنغافورة</span>
+                        </li>
+                        <li>
+                            <time datetime="2025-10-05">5 أكتوبر 2025</time>
+                            <span>رحلة Honeymoon &mdash; جزر المالديف</span>
+                        </li>
+                        <li>
+                            <time datetime="2025-09-27">27 سبتمبر 2025</time>
+                            <span>مدارس براعم &mdash; برنامج تعليمي في لندن</span>
+                        </li>
+                    </ul>
+                </article>
+                <article class="trust-card trust-card--badges" aria-labelledby="trust-badges-title">
+                    <h3 id="trust-badges-title">شركاء معتمدون</h3>
+                    <div class="partner-badges" aria-label="شارات الاعتماد">
+                        <span class="partner-badge">IATA</span>
+                        <span class="partner-badge">Saudi Tourism</span>
+                        <span class="partner-badge">Hilton Honors</span>
+                        <span class="partner-badge">Qatar Airways</span>
+                    </div>
+                    <p class="trust-note">نتعامل مع شبكات موثوقة لضمان حجوزات مؤكدة ودعم على مدار الساعة.</p>
+                </article>
+                <article class="trust-card trust-card--newsletter" aria-labelledby="trust-newsletter-title">
+                    <h3 id="trust-newsletter-title">انضم إلى نشرتنا</h3>
+                    <p>استلم عروض موسمية ونصائح رحلات حصرية كل أسبوعين مباشرة إلى بريدك.</p>
+                    <form id="newsletterForm" class="newsletter-form" novalidate>
+                        <label for="newsletterEmail" class="sr-only">بريدك الإلكتروني</label>
+                        <div class="newsletter-field">
+                            <input id="newsletterEmail" name="newsletterEmail" type="email" placeholder="name@example.com" required>
+                            <button type="submit">اشترك الآن</button>
+                        </div>
+                        <p class="newsletter-message" id="newsletterMessage" role="status" aria-live="polite"></p>
+                    </form>
+                </article>
+            </div>
+        </section>
+    </main>
+    <div class="profile-overlay" id="profileOverlay" hidden aria-hidden="true"></div>
+    <aside class="profile-panel" id="profilePanel" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="profile-panel__header">
+            <h3>الملف الشخصي</h3>
+            <button type="button" class="profile-panel__close" id="closeProfilePanel" aria-label="إغلاق اللوحة">×</button>
+        </div>
+        <div class="profile-panel__body">
+            <div class="profile-info-card">
+                <div class="profile-info-row">
+                    <span class="profile-info-label">الاسم</span>
+                    <span class="profile-info-value" id="profileNameDisplay">عائشة</span>
+                </div>
+                <div class="profile-info-row">
+                    <span class="profile-info-label">البريد الإلكتروني</span>
+                    <span class="profile-info-value" id="profileEmailDisplay">aisha@triply.sa</span>
+                </div>
+            </div>
+            <form id="profileEditForm" class="profile-edit" autocomplete="off" hidden>
+                <label for="profileEditName">تحديث الاسم</label>
+                <input id="profileEditName" name="profileEditName" type="text" value="عائشة" required>
+                <div class="profile-edit__actions">
+                    <button type="submit" class="profile-save">حفظ</button>
+                    <button type="button" class="profile-cancel" id="cancelProfileEdit">إلغاء</button>
+                </div>
+            </form>
+            <div class="profile-actions">
+                <button type="button" class="profile-logout" id="profileLogout">تسجيل الخروج</button>
+            </div>
+            <div class="profile-form__message" id="profileMessage" role="status" aria-live="polite"></div>
+        </div>
+    </aside>
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="footer-logo" href="index.html" aria-label="Triply Home">
+                        <img src="png/logo.png" alt="Triply Logo" loading="lazy">
+                        <span>Triply</span>
+                    </a>
+                    <p>Triply تبني تجارب سفر متكاملة للشركات والعائلات عبر فريق متخصص يتابع كل التفاصيل من الفكرة وحتى العودة.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>روابط سريعة</h4>
+                    <ul class="footer-nav" role="list">
+                        <li><a href="index.html#services">خدمات Triply</a></li>
+                        <li><a href="index.html#offers">عروض الموسم</a></li>
+                        <li><a href="index.html#faq">الأسئلة الشائعة</a></li>
+                        <li><a href="services.html">جميع الخدمات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>الدعم والتواصل</h4>
+                    <div class="footer-meta">
+                        <a href="mailto:support@triply.com">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6.5a1.5 1.5 0 0 1 1.5-1.5h15a1.5 1.5 0 0 1 1.5 1.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11zm1.8-.3a.3.3 0 0 0-.3.3v.4l7.5 4.9 7.5-4.9v-.4a.3.3 0 0 0-.3-.3H4.8zm14.4 3.2-6.9 4.5a.9.9 0 0 1-.96 0L4.4 9.4v8.1a.3.3 0 0 0 .3.3h15a.3.3 0 0 0 .3-.3V9.4z"></path></svg>
+                            support@triply.com
+                        </a>
+                        <a href="tel:+966500000000">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.9 3.2c.4-.4.9-.5 1.4-.3l3.2 1.3c.6.2.9.9.7 1.5l-.9 2.5c-.2.6.1 1.3.6 1.6l2.1 1.4c.5.3 1.2.3 1.6-.2l1.6-1.6c.5-.5 1.2-.6 1.8-.3l2.9 1.3c.6.3.9 1 .7 1.6-.8 2.4-2.4 4.7-4.7 6.5-2.3 1.7-4.9 2.7-7.4 2.8-.6 0-1.2-.3-1.4-.8l-1.2-2.7c-.2-.5-.1-1.1.3-1.5l1.9-1.9c.4-.4.4-1 .1-1.5l-1.2-1.8c-.3-.4-.8-.6-1.3-.5l-2.8.6c-.6.1-1.2-.1-1.5-.6L3 8.2c-.3-.5-.2-1.1.2-1.5l3.7-3.5z"></path></svg>
+                            +966 53 333 3333
+                        </a>
+                        <span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5a6.5 6.5 0 0 1 6.5 6.5c0 4.5-4.9 9.9-5.9 10.9-.3.3-.8.3-1.1 0-.9-1-5.9-6.4-5.9-10.9A6.5 6.5 0 0 1 12 2.5zm0 3a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"></path></svg>
+                            الرياض، المملكة العربية السعودية
+                        </span>
+                        <span>خدمة عملاء على مدار الساعة</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2024 Triply. جميع الحقوق محفوظة.</span>
+                <div class="footer-social" aria-label="روابط التواصل الاجتماعي">
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="X">X</a>
+                    <a href="#" aria-label="Instagram">Ig</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <button type="button" class="scroll-top" aria-label="العودة إلى الأعلى"><span aria-hidden="true">↑</span></button>
+    <script src="main.js"></script>
+</body>
+</html>
